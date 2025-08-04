@@ -1,22 +1,4 @@
-def summ(a, b):
-    return a + b
-
-
-def sub(a, b):
-    return a - b
-
-
-def mul(a, b):
-    return a * b
-
-
-def div(a, b):
-    if b == 0:
-        return "На нуль делить нельзя"
-    return a / b
-
-def poow(a, b):
-    return a ** b
+from utils import  *
 
 def main():
     while input("Чтобы выйти введи q, а чтобы продолжить нажми enter") != 'q':
@@ -36,7 +18,6 @@ def main():
             print (poow(a, b))
         else:
             print("Нет такой операции")
-
 
 
 if __name__ == "__main__":
